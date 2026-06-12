@@ -1,0 +1,67 @@
+{
+  "__info": [],
+  "dependencyTreeRoots": [
+    {
+      "name": "root",
+      "reference": "workspace:."
+    }
+  ],
+  "ignorePatternData": null,
+  "enableTopLevelFallback": true,
+  "fallbackPool": [["pkg", ["actual-pkg", "workspace:actual-pkg"]]],
+  "fallbackExclusionList": [],
+  "packageRegistryData": [
+    [
+      null,
+      [
+        [
+          null,
+          {
+            "packageLocation": "./",
+            "packageDependencies": [],
+            "linkType": "SOFT"
+          }
+        ]
+      ]
+    ],
+    [
+      "root",
+      [
+        [
+          "workspace:.",
+          {
+            "packageLocation": "./",
+            "packageDependencies": [],
+            "linkType": "SOFT"
+          }
+        ]
+      ]
+    ],
+    [
+      "app",
+      [
+        [
+          "workspace:app",
+          {
+            "packageLocation": "./packages/app/",
+            "packageDependencies": [],
+            "linkType": "SOFT"
+          }
+        ]
+      ]
+    ],
+    [
+      "actual-pkg",
+      [
+        [
+          "workspace:actual-pkg",
+          {
+            "packageLocation": "./packages/actual-pkg/",
+            "packageDependencies": [],
+            "linkType": "SOFT"
+          }
+        ]
+      ]
+    ]
+  ]
+}

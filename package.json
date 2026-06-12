@@ -1,0 +1,7 @@
+{
+  "name": "tsgo-pnp-fallback-alias-repro",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ]
+}
